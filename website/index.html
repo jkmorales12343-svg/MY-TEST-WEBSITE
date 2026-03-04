@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InkEd Tattoo Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="images/favicon.jpg">
+    <style>
+        .logo {
+            width: 60px;
+            height: 60px;
+            background: black;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Hero Banner -->
+    <section id="hero">
+        <div class="hero-text">
+            <h1>InkEd Tattoo Studio</h1>
+            <p>Custom Tattoos • Cover-Ups • Repairs</p>
+            <a href="#gallery" class="btn">See Our Work</a>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#location">Location</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We specialize in customized tattoos, cover-ups, and tattoo repair. Our artists bring your vision to life with precision and creativity.</p>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2>Our Work</h2>
+        <div class="gallery">
+            <img src="image/tattoo1.jpg" alt="Custom black linework tattoo design featuring intricate geometric patterns and flowing lines" onclick="openImage(this)">
+            <img src="image/tattoo2.jpg" alt="Custom tattoo design 2" onclick="openImage(this)">
+            <img src="image/tattoo3.jpg" alt="Custom tattoo design 3" onclick="openImage(this)">
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location">
+        <h2>Our Location</h2>
+        <p>Brgy Casili, Mandaue City, Cebu, Philippines 6014</p>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.123456789!2d123.933!3d10.333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33a999999999999%3A0x999999999999999!2sBrgy%20Casili%2C%20Mandaue%20City%2C%20Cebu%2C%20Philippines!5e0!3m2!1sen!2sph!4v1700000000000" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>📞 0915 790 3821</p>
+        <p>📍 Mandaue City</p>
+        <p>
+            <a href="https://wa.me/639157903821" target="_blank">WhatsApp</a> |
+            <a href="https://www.facebook.com/edviradormorales" target="_blank">Facebook</a> |
+            <a href="https://www.instagram.com/ed_inkedtattoo" target="_blank">Instagram</a>
+        </p>
+    </section>
+
+    <!-- Modal for enlarged images -->
+    <div id="modal" class="modal">
+        <span onclick="closeImage()" class="close">&times;</span>
+        <img id="modal-img" alt="Enlarged tattoo design">
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 InkEd Tattoo Studio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function openImage(img) {
+            const modal = document.getElementById("modal");
+            const modalImg = document.getElementById("modal-img");
+            modal.style.display = "flex";
+            modalImg.src = img.src;
+            modalImg.alt = img.alt;
+        }
+
+        function closeImage() {
+            document.getElementById("modal").style.display = "none";
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById("modal");
+            if (event.target === modal) {
+                closeImage();
+            }
+        }
+    </script>
+</body>
+</html>
+
+
+<!-- Navigation with Logo -->
+<header class="navbar">
+    <div class="logo">
+        <img src="images/logo.png" alt="InkEd Tattoo Studio Logo">
+    </div>
+    <nav class="nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#location" class="nav-link">Location</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+</header>
